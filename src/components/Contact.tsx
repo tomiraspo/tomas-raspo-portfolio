@@ -108,7 +108,8 @@ const Contact = () => {
                     placeholder={t("contact.namePlaceholder")}
                     required
                     className="bg-background/50 border-primary/20 focus:border-primary"
-                  />
+                  maxLength={100}
+                    />
                 </div>
                 <div className="space-y-2">
                   <Label htmlFor="email">{t("contact.emailLabel")}</Label>
@@ -119,7 +120,8 @@ const Contact = () => {
                     placeholder={t("contact.emailPlaceholder")}
                     required
                     className="bg-background/50 border-primary/20 focus:border-primary"
-                  />
+                  maxLength={120}
+                    />
                 </div>
                 <div className="space-y-2">
                   <Label htmlFor="subject">{t("contact.subjectLabel")}</Label>
@@ -129,7 +131,8 @@ const Contact = () => {
                     placeholder={t("contact.subjectPlaceholder")}
                     required
                     className="bg-background/50 border-primary/20 focus:border-primary"
-                  />
+                  maxLength={150}
+                    />
                 </div>
                 <div className="space-y-2">
                   <Label htmlFor="message">{t("contact.messageLabel")}</Label>
@@ -140,7 +143,8 @@ const Contact = () => {
                     required
                     rows={5}
                     className="bg-background/50 border-primary/20 focus:border-primary"
-                  />
+                  maxLength={1500}
+                    />
                 </div>
                 <Button
                   type="submit"
