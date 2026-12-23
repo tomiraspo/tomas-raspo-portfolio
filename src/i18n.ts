@@ -15,7 +15,7 @@ const resources = {
         contact: "Contacto",
       },
       hero: {
-        role: " Analista Funcional y BI · Automatización",
+        role: "Analista Funcional y BI · Automatización",
         location: "Argentina",
         downloadCv: "Descargar CV",
       },
@@ -24,15 +24,15 @@ const resources = {
         subtitle: "Conoce más sobre mi trayectoria y habilidades",
         p1_1: "Soy ",
         p1_bold: "Analista Funcional y BI",
-        p1_2: ". Conecto la operación con la tecnología: documento requisitos, organizo datos en dashboards y automatizo alertas con",
+        p1_2: ". Conecto la operación con la tecnología: documento requisitos, organizo datos en dashboards y automatizo alertas con ",
         p1_bold2: "uso de programación.",
         p1_3: " Eso me permite acompañar un proyecto desde el relevamiento hasta que está funcionando.",
         p2_1: "Uso datos y automatización para resolver problemas concretos de operación. En ",
         p2_bold: "ClarVision BI",
         p2_2: " armé el circuito completo para detectar el ausentismo de una clínica: base de datos en MySQL, dashboard en Power BI y alertas automáticas con n8n.",
-        p3_1: "Además de analizar, Tengo mi ",
+        p3_1: "Además de analizar, tengo mi ",
         p3_bold: "Sistema de Turnos",
-        p3_2: " (C#, .NET y Digital Ocean) funciona en producción y puede probarse con una cuenta demo para hacer pruebas.",
+        p3_2: " (C#, .NET y Digital Ocean) funcionando en producción y puede probarse con una cuenta demo para hacer pruebas.",
         p4: "He trabajado en Argentina, Italia y Portugal bajo metodologías ágiles, priorizando documentación clara y software mantenible.",
       },
       skills: {
@@ -73,6 +73,10 @@ const resources = {
         visitWebsite: "Visitar sitio web",
         viewReference: "Ver constancia",
         items: {
+          freelance: {
+            title: "Analista de Datos y Automatización",
+            description: "Diseño de modelos de datos en MySQL y KPIs, dashboards en Power BI (incluyendo ClarVision BI), automatización de reportes y flujos CRM/ERP con n8n, aplicaciones web de reservas en React/TypeScript y Blazor/.NET, y seguimiento AR/AP basado en SAP FI.",
+          },
           odesur: {
             title: "Informático",
             description: "Gestión logística de infraestructura IT, control de inventarios, coordinación de proveedores y seguimiento de incidencias.",
@@ -150,7 +154,7 @@ const resources = {
         p1_1: "I am a ",
         p1_bold: "Functional & BI Analyst",
         p1_2: ". I turn business needs into clear requirements and, when needed, build them into software with ",
-        p1_bold2: "programmation",
+        p1_bold2: "programming.",
         p1_3: " That lets me support a project from requirements gathering until it is up and running.",
         p2_1: "I use data and automation to solve concrete operational problems. In ",
         p2_bold: "ClarVision BI",
@@ -198,6 +202,10 @@ const resources = {
         visitWebsite: "Visit website",
         viewReference: "View certificate",
         items: {
+          freelance: {
+            title: "Data & Automation Analyst",
+            description: "MySQL data modeling and KPI queries, Power BI dashboards (including ClarVision BI), report and CRM/ERP automation with n8n, booking web apps in React/TypeScript and Blazor/.NET, and AR/AP tracking grounded in SAP FI concepts.",
+          },
           odesur: {
             title: "IT Assistant",
             description: "Logistics management of IT infrastructure, inventory tracking, vendor coordination, and incident resolution.",
