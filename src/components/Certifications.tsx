@@ -33,10 +33,10 @@ import ProgramacionPython from "@/assets/certificates/ProgramacionPython.png";
 
 const certifications = [
   {
-    date: "July 2025",
-    title: "EF SET English Certificate",
+    date: "December 2026",
+    title: "EF SET English Certificate (C1 Advanced)",
     organization: "EF SET",
-    link: "https://drive.google.com/file/d/1SGRniIEP56btSBC6vCl6nom5nxwxoVEU/view?usp=sharing",
+    link: "https://cert.efset.org/RgAdkW",
     image: EFCore,
   },
   {
