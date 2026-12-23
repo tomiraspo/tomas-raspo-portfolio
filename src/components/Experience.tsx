@@ -39,7 +39,7 @@ const Experience = () => {
       },
       descriptionKey: "experience.items.freelance.description",
       website: "https://tr-digital-studio.vercel.app/",
-      logo: "/tr-digital-studio.png",
+      logo: "/Gemini_Generated_Image_f57de07fe53f67a1.jpeg",
     },
     {
       titleKey: "experience.items.odesur.title",
