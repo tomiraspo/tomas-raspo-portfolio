@@ -3,6 +3,9 @@ import { Mail, Linkedin, FileDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import profileImage from "@/assets/foto.jpeg";
 
+const CV_FILE_PATH = "/Tomas_Raspo_CV_Data_Business_Analyst_EN.pdf";
+const CV_DOWNLOAD_NAME = "Tomas_Raspo_CV_Data_Business_Analyst_EN.pdf";
+
 const Hero = () => {
   const { t, i18n } = useTranslation();
 
@@ -40,7 +43,7 @@ const Hero = () => {
 
         {/* Title */}
         <p className="text-xl md:text-2xl text-foreground/90 font-semibold mb-3">
-          {t("hero.role", "Functional & BI Analyst")}
+          {t("hero.role", "Data & Business Analyst")}
         </p>
 
         {/* Value proposition */}
@@ -93,12 +96,13 @@ const Hero = () => {
             variant="outline"
             size="lg"
             className="border-primary/50 text-foreground hover:bg-primary/10 transition-all hover:border-primary"
-            asChild 
+            asChild
           >
-            <a 
-                href="Tomas_Raspo_Analista_Funcional.pdf" 
-                download="Tomas_Raspo_CV.pdf" 
-                target="_blank" 
+            <a
+              href={CV_FILE_PATH}
+              download={CV_DOWNLOAD_NAME}
+              target="_blank"
+              rel="noopener noreferrer"
             >
               <FileDown className="mr-2 h-5 w-5" />
               {t("hero.downloadCv", "Download CV")}
