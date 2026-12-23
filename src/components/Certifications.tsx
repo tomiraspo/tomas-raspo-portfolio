@@ -36,7 +36,7 @@ const certifications = [
     date: "December 2026",
     title: "EF SET English Certificate 61/100 (C1 Advanced)",
     organization: "EF SET",
-    link: "/ef-set-c1.pdf",
+    link: "https://cert.efset.org/RgAdkW",
     image: EFSetC1,
   },
   {
