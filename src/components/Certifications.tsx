@@ -12,7 +12,7 @@ import {
 } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
 
-import EFCore from "@/assets/certificates/EF Core.png";
+import EFSetC1 from "@/assets/certificates/EF-SET-Certificate-C1.png";
 import LeadershipPORTUGAL from "@/assets/certificates/LeadershipPORTUGAL.png";
 import LeadershipITALIA from "@/assets/certificates/LeadershipITALIA.png";
 import SpeakEnglish from "@/assets/certificates/SpeakEnglish.png";
@@ -34,10 +34,10 @@ import ProgramacionPython from "@/assets/certificates/ProgramacionPython.png";
 const certifications = [
   {
     date: "December 2026",
-    title: "EF SET English Certificate (C1 Advanced)",
+    title: "EF SET English Certificate 61/100 (C1 Advanced)",
     organization: "EF SET",
-    link: "https://cert.efset.org/RgAdkW",
-    image: EFCore,
+    link: "/ef-set-c1.pdf",
+    image: EFSetC1,
   },
   {
     date: "May 2024",
