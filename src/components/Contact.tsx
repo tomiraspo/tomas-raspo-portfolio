@@ -6,6 +6,9 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 
+const CV_ES_PATH = "/Tomas_Raspo_CV_BI_Datos_SSr.pdf";
+const CV_ES_DOWNLOAD_NAME = "Tomas_Raspo_CV_BI_Datos_SSr.pdf";
+
 const Contact = () => {
   const { t } = useTranslation();
 
@@ -25,7 +28,7 @@ const Contact = () => {
             <h3 className="text-2xl font-semibold text-foreground mb-6">
               {t("contact.infoTitle")}
             </h3>
-            
+
             <Card className="bg-card/50 border-primary/20">
               <CardHeader>
                 <CardTitle className="flex items-center gap-2 text-primary">
@@ -73,16 +76,17 @@ const Contact = () => {
                 <CardDescription>{t("contact.downloadCvDesc")}</CardDescription>
               </CardHeader>
               <CardContent>
-                <Button 
+                <Button
                   className="w-full bg-primary hover:bg-primary/90"
                   asChild
                 >
                   <a
-                    href="Tomas_Raspo_Analista_Funcional.pdf" 
-                    download="Tomas_Raspo_CV.pdf"
+                    href={CV_ES_PATH}
+                    download={CV_ES_DOWNLOAD_NAME}
                     target="_blank"
+                    rel="noopener noreferrer"
                   >
-                    {t("contact.downloadCvBtn")}
+                    {t("contact.downloadCvBtn")} (ES)
                   </a>
                 </Button>
               </CardContent>
@@ -95,7 +99,7 @@ const Contact = () => {
               <CardTitle className="text-foreground">{t("contact.formTitle")}</CardTitle>
             </CardHeader>
             <CardContent>
-              <form 
+              <form
                 action="https://formspree.io/f/mgvpjowq"
                 method="POST"
                 className="space-y-4"
@@ -108,8 +112,8 @@ const Contact = () => {
                     placeholder={t("contact.namePlaceholder")}
                     required
                     className="bg-background/50 border-primary/20 focus:border-primary"
-                  maxLength={100}
-                    />
+                    maxLength={100}
+                  />
                 </div>
                 <div className="space-y-2">
                   <Label htmlFor="email">{t("contact.emailLabel")}</Label>
@@ -120,8 +124,8 @@ const Contact = () => {
                     placeholder={t("contact.emailPlaceholder")}
                     required
                     className="bg-background/50 border-primary/20 focus:border-primary"
-                  maxLength={120}
-                    />
+                    maxLength={120}
+                  />
                 </div>
                 <div className="space-y-2">
                   <Label htmlFor="subject">{t("contact.subjectLabel")}</Label>
@@ -131,8 +135,8 @@ const Contact = () => {
                     placeholder={t("contact.subjectPlaceholder")}
                     required
                     className="bg-background/50 border-primary/20 focus:border-primary"
-                  maxLength={150}
-                    />
+                    maxLength={150}
+                  />
                 </div>
                 <div className="space-y-2">
                   <Label htmlFor="message">{t("contact.messageLabel")}</Label>
@@ -143,8 +147,8 @@ const Contact = () => {
                     required
                     rows={5}
                     className="bg-background/50 border-primary/20 focus:border-primary"
-                  maxLength={1500}
-                    />
+                    maxLength={1500}
+                  />
                 </div>
                 <Button
                   type="submit"
