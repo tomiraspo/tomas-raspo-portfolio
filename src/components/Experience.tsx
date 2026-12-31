@@ -42,32 +42,6 @@ const Experience = () => {
       logo: "/Gemini_Generated_Image_f57de07fe53f67a1.jpeg",
     },
     {
-      titleKey: "experience.items.odesur.title",
-      company: "Organización Deportiva Suramericana (ODESUR)",
-      period: {
-        es: "sep. 2026",
-        en: "Sep 2026",
-      },
-      location: {
-        es: "Rafaela, Santa Fe, Argentina",
-        en: "Rafaela, Santa Fe, Argentina",
-      },
-      descriptionKey: "experience.items.odesur.description",
-      website: "https://odesur.org/",
-      logo: "/odesur.png",
-      referenceDoc: "/_TOMÁS_RASPO_ODESUR.pdf",
-    },
-    {
-      titleKey: "experience.items.pitentino.title",
-      company: "ITES Alberto Pitentino",
-      period: { es: "2025", en: "2025" },
-      location: { es: "Mantova, Italia", en: "Mantua, Italy" },
-      descriptionKey: "experience.items.pitentino.description",
-      website: "https://www.pitentino.edu.it/",
-      logo: "/EscuelaItalia.jpg",
-      referenceDoc: "/annotazione_AIESEC_2BTomas_2BRaspo_ITA.pdf",
-    },
-    {
       titleKey: "experience.items.wildsmile.title",
       company: "Wildsmile",
       period: { es: "2023 - 2025", en: "2023 - 2025" },
@@ -97,6 +71,114 @@ const Experience = () => {
     },
   ];
 
+  const volunteerExperiences: ExperienceItem[] = [
+    {
+      titleKey: "experience.items.odesur.title",
+      company: "Organización Deportiva Suramericana (ODESUR)",
+      period: {
+        es: "sep. 2026",
+        en: "Sep 2026",
+      },
+      location: {
+        es: "Rafaela, Santa Fe, Argentina",
+        en: "Rafaela, Santa Fe, Argentina",
+      },
+      descriptionKey: "experience.items.odesur.description",
+      website: "https://odesur.org/",
+      logo: "/odesur.png",
+      referenceDoc: "/_TOMÁS_RASPO_ODESUR.pdf",
+    },
+    {
+      titleKey: "experience.items.pitentino.title",
+      company: "ITES Alberto Pitentino",
+      period: { es: "2025", en: "2025" },
+      location: { es: "Mantova, Italia", en: "Mantua, Italy" },
+      descriptionKey: "experience.items.pitentino.description",
+      website: "https://www.pitentino.edu.it/",
+      logo: "/EscuelaItalia.jpg",
+      referenceDoc: "/annotazione_AIESEC_2BTomas_2BRaspo_ITA.pdf",
+    },
+  ];
+
+  const renderCard = (exp: ExperienceItem, index: number) => {
+    const companyLabel = resolveText(exp.company);
+
+    return (
+      <Card
+        key={`${exp.titleKey}-${index}`}
+        className="p-6 hover:shadow-lg transition-all duration-300 group animate-fade-in"
+        style={{ animationDelay: `${index * 0.1}s` }}
+      >
+        <div className="flex flex-col md:flex-row md:items-start gap-4">
+          <div className="flex-1">
+            <div className="flex items-start justify-between gap-4 mb-2">
+              <div>
+                <h3 className="text-xl font-bold text-foreground group-hover:text-primary transition-colors">
+                  {t(exp.titleKey)}
+                </h3>
+                <p className="text-lg text-primary font-semibold">
+                  {companyLabel}
+                </p>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap gap-3 text-sm text-muted-foreground mb-3">
+              <span className="flex items-center gap-1">
+                <Building2 size={16} />
+                {resolveText(exp.location)}
+              </span>
+              <span>•</span>
+              <span>{resolveText(exp.period)}</span>
+            </div>
+
+            <p className="text-foreground mb-4">{t(exp.descriptionKey)}</p>
+
+            <div className="flex flex-wrap gap-3">
+              {exp.website && (
+                <a
+                  href={exp.website}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-4 py-2 bg-primary text-primary-foreground rounded-lg hover:bg-primary/90 transition-all duration-300 group-hover:gap-3"
+                >
+                  <span>{t("experience.visitWebsite")}</span>
+                  <ExternalLink size={16} />
+                </a>
+              )}
+
+              {exp.referenceDoc && (
+                <a
+                  href={exp.referenceDoc}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-4 py-2 border border-primary text-primary rounded-lg hover:bg-primary/10 transition-all duration-300"
+                >
+                  <span>{t("experience.viewReference")}</span>
+                  <FileText size={16} />
+                </a>
+              )}
+            </div>
+          </div>
+
+          <div className="md:w-24 md:h-24 w-full h-20 flex items-center justify-center bg-muted rounded-lg group-hover:bg-primary/10 transition-colors">
+            {exp.logo ? (
+              <img
+                src={exp.logo}
+                alt={`${companyLabel} Logo`}
+                className="h-full w-full object-contain p-2"
+              />
+            ) : (
+              <Building2
+                size={32}
+                className="text-muted-foreground group-hover:text-primary transition-colors"
+              />
+            )}
+          </div>
+        </div>
+      </Card>
+    );
+  };
+
   return (
     <section id="experiencia" className="py-20 bg-background">
       <div className="container mx-auto px-4">
@@ -110,86 +192,24 @@ const Experience = () => {
         </div>
 
         <div className="space-y-6">
-          {experiences.map((exp, index) => {
-            const companyLabel = resolveText(exp.company);
+          {experiences.map((exp, index) => renderCard(exp, index))}
+        </div>
 
-            return (
-              <Card
-                key={index}
-                className="p-6 hover:shadow-lg transition-all duration-300 group animate-fade-in"
-                style={{ animationDelay: `${index * 0.1}s` }}
-              >
-                <div className="flex flex-col md:flex-row md:items-start gap-4">
-                  <div className="flex-1">
-                    <div className="flex items-start justify-between gap-4 mb-2">
-                      <div>
-                        <h3 className="text-xl font-bold text-foreground group-hover:text-primary transition-colors">
-                          {t(exp.titleKey)}
-                        </h3>
-                        <p className="text-lg text-primary font-semibold">
-                          {companyLabel}
-                        </p>
-                      </div>
-                    </div>
+        <div className="mt-20">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4 bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
+              {lang === "es" ? "Voluntariado" : "Volunteering"}
+            </h2>
+            <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
+              {lang === "es"
+                ? "Experiencias de colaboración, impacto social y soporte técnico en entornos internacionales y deportivos"
+                : "Collaboration, social impact, and technical support roles in international and sports environments"}
+            </p>
+          </div>
 
-                    <div className="flex flex-wrap gap-3 text-sm text-muted-foreground mb-3">
-                      <span className="flex items-center gap-1">
-                        <Building2 size={16} />
-                        {resolveText(exp.location)}
-                      </span>
-                      <span>•</span>
-                      <span>{resolveText(exp.period)}</span>
-                    </div>
-
-                    <p className="text-foreground mb-4">
-                      {t(exp.descriptionKey)}
-                    </p>
-
-                    <div className="flex flex-wrap gap-3">
-                      {exp.website && (
-                        <a
-                          href={exp.website}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="inline-flex items-center gap-2 px-4 py-2 bg-primary text-primary-foreground rounded-lg hover:bg-primary/90 transition-all duration-300 group-hover:gap-3"
-                        >
-                          <span>{t("experience.visitWebsite")}</span>
-                          <ExternalLink size={16} />
-                        </a>
-                      )}
-
-                      {exp.referenceDoc && (
-                        <a
-                          href={exp.referenceDoc}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="inline-flex items-center gap-2 px-4 py-2 border border-primary text-primary rounded-lg hover:bg-primary/10 transition-all duration-300"
-                        >
-                          <span>{t("experience.viewReference")}</span>
-                          <FileText size={16} />
-                        </a>
-                      )}
-                    </div>
-                  </div>
-
-                  <div className="md:w-24 md:h-24 w-full h-20 flex items-center justify-center bg-muted rounded-lg group-hover:bg-primary/10 transition-colors">
-                    {exp.logo ? (
-                      <img
-                        src={exp.logo}
-                        alt={`${companyLabel} Logo`}
-                        className="h-full w-full object-contain p-2"
-                      />
-                    ) : (
-                      <Building2
-                        size={32}
-                        className="text-muted-foreground group-hover:text-primary transition-colors"
-                      />
-                    )}
-                  </div>
-                </div>
-              </Card>
-            );
-          })}
+          <div className="space-y-6">
+            {volunteerExperiences.map((exp, index) => renderCard(exp, index))}
+          </div>
         </div>
       </div>
     </section>
