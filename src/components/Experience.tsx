@@ -91,7 +91,7 @@ const Experience = () => {
     {
       titleKey: "experience.items.pitentino.title",
       company: "ITES Alberto Pitentino",
-      period: { es: "2025", en: "2025" },
+      period: { es: "abr. - jun. 2025", en: "Apr - Jun 2025" },
       location: { es: "Mantova, Italia", en: "Mantua, Italy" },
       descriptionKey: "experience.items.pitentino.description",
       website: "https://www.pitentino.edu.it/",
@@ -198,7 +198,7 @@ const Experience = () => {
         <div className="mt-20">
           <div className="text-center mb-12">
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4 bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-              {lang === "es" ? "Voluntariado" : "Volunteering"}
+              {lang === "es" ? "Experiencia voluntaria" : "Volunteer Experience"}
             </h2>
             <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
               {lang === "es"
