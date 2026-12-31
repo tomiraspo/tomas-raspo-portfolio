@@ -5,6 +5,7 @@ import profileImage from "@/assets/foto.jpeg";
 
 const CV_FILE_PATH = "/Tomas_Raspo_CV_Data_Business_Analyst_EN.pdf";
 const CV_DOWNLOAD_NAME = "Tomas_Raspo_CV_Data_Business_Analyst_EN.pdf";
+const EFSET_C1_URL = "https://cert.efset.org/RgAdkW";
 
 const Hero = () => {
   const { t, i18n } = useTranslation();
@@ -33,6 +34,24 @@ const Hero = () => {
               alt="Tomas Raspo"
               className="relative w-40 h-40 rounded-full object-cover border-4 border-primary/50 shadow-2xl"
             />
+            <a
+              href={EFSET_C1_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              title={
+                lang === "es"
+                  ? "Ver certificado oficial EF SET C1 (Inglés)"
+                  : "View official EF SET C1 Certificate (English)"
+              }
+              aria-label={
+                lang === "es"
+                  ? "Certificado oficial EF SET C1 en inglés"
+                  : "Official EF SET C1 English certificate"
+              }
+              className="absolute -top-1 -right-1 z-20 flex h-10 w-10 items-center justify-center rounded-full bg-pink-500 text-xs font-extrabold tracking-tight text-white shadow-lg ring-2 ring-background transition-all duration-200 hover:scale-110 hover:bg-pink-600"
+            >
+              C1
+            </a>
           </div>
         </div>
 
