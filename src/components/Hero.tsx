@@ -1,5 +1,5 @@
 import { useTranslation } from "react-i18next";
-import { Mail, Linkedin, FileDown } from "lucide-react";
+import { Mail, Linkedin, FileDown, BadgeCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import profileImage from "@/assets/foto.jpeg";
 
@@ -27,7 +27,7 @@ const Hero = () => {
       <div className="relative z-10 text-center max-w-4xl animate-fade-in">
         {/* Profile Image */}
         <div className="mb-8 inline-block">
-          <div className="relative">
+          <div className="relative group">
             <div className="absolute inset-0 bg-gradient-to-r from-primary to-accent rounded-full blur-xl opacity-50 animate-pulse-glow" />
             <img
               src={profileImage}
@@ -40,17 +40,18 @@ const Hero = () => {
               rel="noopener noreferrer"
               title={
                 lang === "es"
-                  ? "Ver certificado oficial EF SET C1 (Inglés)"
-                  : "View official EF SET C1 Certificate (English)"
+                  ? "Certificado oficial EF SET C1 (Inglés)"
+                  : "Official EF SET C1 Certificate (English)"
               }
               aria-label={
                 lang === "es"
                   ? "Certificado oficial EF SET C1 en inglés"
                   : "Official EF SET C1 English certificate"
               }
-              className="absolute -top-1 -right-1 z-20 flex h-10 w-10 items-center justify-center rounded-full bg-pink-500 text-xs font-extrabold tracking-tight text-white shadow-lg ring-2 ring-background transition-all duration-200 hover:scale-110 hover:bg-pink-600"
+              className="absolute -top-1.5 -right-2 z-20 inline-flex items-center gap-1 rounded-full border border-pink-300/50 bg-pink-500/20 px-2.5 py-1 text-[11px] font-semibold tracking-wide text-pink-100 shadow-[0_6px_20px_rgba(244,114,182,0.28)] backdrop-blur-md ring-2 ring-background/80 transition-all duration-300 hover:-translate-y-0.5 hover:border-pink-300/80 hover:bg-pink-500/35 hover:text-white"
             >
-              C1
+              <BadgeCheck className="h-3.5 w-3.5 text-pink-300" />
+              <span>C1</span>
             </a>
           </div>
         </div>
